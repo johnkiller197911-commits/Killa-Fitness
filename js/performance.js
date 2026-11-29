@@ -155,8 +155,8 @@ function smartBuild(){
  if(!allowed.includes(smartGroup))smartGroup='Chest';
  const times=[30,45,60,75,90],ti=Math.max(0,times.indexOf(+smartMinutes));
  const tier=smartFeeling==='strong'?2:smartFeeling==='balanced'?1:0;
- const targets=[[7,9,11,13,15],[9,12,14,17,19],[12,15,19,22,26]];
- const counts=[[3,4,4,5,5],[4,4,5,6,6],[5,5,6,7,8]];
+ const targets=[[7,9,11,13,15],[9,12,14,17,19],[15,18,22,26,30]];
+ const counts=[[3,4,4,5,5],[4,4,5,6,6],[5,7,9,11,13]];
  const target=targets[tier][ti];
  const pool=catalog.filter(c=>c[1]===smartGroup&&killaGymEnabled.includes(c[2])).map(c=>c[0]);
  if(!pool.length)return [];
@@ -176,7 +176,8 @@ function smartBuild(){
   out.push({name:chosen,sets:2,reps:iso?'10–12':'6–12',rest:90,method:'Straight Sets',alternatives:pool.filter(n=>n!==chosen)});
  }
  if(!out.length)return [];
- const max=tier===2?5:4;
+ // Beast Mode spreads the workload across more distinct stations rather than piling five sets onto seven exercises.
+ const max=tier===2?3:4;
  let total=out.reduce((n,e)=>n+e.sets,0),idx=0;
  while(total<target&&out.some(e=>e.sets<max)){
   const e=out[idx%out.length];if(e.sets<max){e.sets++;total++;}

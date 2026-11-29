@@ -1,10 +1,9 @@
 {
-  "version": "10.2.0",
-  "build": 1020,
+  "version": "10.2.1",
+  "build": 1021,
   "notes": [
-    "90-second default rest timer (adjustable)",
-    "Automatic incremental load when more than 12 reps are logged with manageable effort",
-    "Beast Mode: 12–26 working sets depending on 30–90 minute sessions",
-    "Gym-equipment-aware single-muscle training and safer substitutions"
+    "Beast Mode now scales to 5/7/9/11/13 exercises for 30/45/60/75/90 minutes",
+    "15/18/22/26/30 planned working sets with three-set cap per exercise",
+    "Keeps 90-second rest, automatic load increases after more than 12 manageable reps, and existing history"
   ]
 }
