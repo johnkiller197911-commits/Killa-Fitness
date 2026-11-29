@@ -1,10 +1,10 @@
 {
-  "version": "10.3.0",
-  "build": 1030,
+  "version": "10.4.0",
+  "build": 1040,
   "notes": [
-    "Beast Mode: 15 distinct exercises at 60 minutes, 18 at 75 and 20 at 90 (subject to equipment availability)",
-    "Working-set targets 24/28/32 for 60/75/90 minute Beast plans; exercises vary between sessions",
-    "Shorter 30/45-minute Beast plans use 8/11 exercises; completion may exceed selected duration",
-    "90-second rest and >12-rep load progression retained; personal workout history unchanged"
+    "Titanium Elite Exercise Vault inspired by approved design, with live catalogue totals and muscle breakdown",
+    "Search, Biceps/Triceps filters, equipment filters, paginated exercise cards, and detail previews",
+    "203 existing exercises retained; existing specific exercise renders used where available; newer entries use anatomy references",
+    "Workout records, training and update logic unchanged"
   ]
 }

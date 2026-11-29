@@ -1,0 +1,51 @@
+
+/* KILLA FITNESS V10.4 — Titanium Exercise Vault */
+.v104-vault{max-width:1250px;margin:0 auto;padding:8px 10px 100px;color:#f3f8f2}
+.v104-hero{position:relative;min-height:230px;overflow:hidden;display:flex;align-items:center;border:1px solid #6f9b45;border-radius:19px;background:radial-gradient(ellipse at 83% 45%,#426a1b,#080f09 53%,#020604);box-shadow:0 0 32px #80ff261d,inset 0 0 45px #000b}
+.v104-hero:after{content:"";position:absolute;bottom:0;left:5%;right:5%;height:3px;background:linear-gradient(90deg,transparent,#a9ff20,transparent);box-shadow:0 0 20px #a9ff2a}
+.v104-hero img{position:absolute;right:-3%;bottom:-27%;width:47%;max-height:310px;object-fit:contain;filter:drop-shadow(0 0 23px #91f72a45)}
+.v104-hero-text{position:relative;z-index:1;width:76%;padding:24px 21px}
+.v104-tag{color:#bbff4b;font-size:10px;font-weight:900;letter-spacing:.18em}
+.v104-hero h1{font-size:clamp(28px,5.5vw,62px);font-style:italic;font-weight:1000;line-height:.94;letter-spacing:-.04em;margin:12px 0;text-shadow:0 6px 20px #000}
+.v104-hero h1 em{color:#b5ff24;font-style:inherit}
+.v104-hero p{font-weight:700;color:#e5f4da;font-size:13px}
+.v104-subnote{display:block;margin-top:11px;max-width:350px;font-size:10px;color:#bdd0b2}
+.v104-total{display:grid;grid-template-columns:minmax(125px,210px) 1fr;border-radius:16px;overflow:hidden;border:1px solid #6c9645;background:linear-gradient(145deg,#142116,#060b08);margin:12px 0 22px;box-shadow:inset 0 1px 0 #ffffff19}
+.v104-total-main{padding:16px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#234116,#090e0a);border-right:1px solid #608c3c}
+.v104-total-main small,.v104-total-main span{font-size:9px;color:#d0dfc5;letter-spacing:.07em;font-weight:900}
+.v104-total-main strong{font-size:clamp(35px,6vw,65px);color:#aaff20;font-style:italic;line-height:1.1;text-shadow:0 0 20px #88fc1f3b}
+.v104-total-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;align-items:stretch}
+.v104-total-grid>div{display:grid;align-content:center;text-align:center;gap:5px;padding:8px 2px;border-right:1px solid #415d333b}
+.v104-total-grid b{font-size:clamp(15px,2vw,24px);color:#e8ffe0}
+.v104-total-grid span{font-size:10px;color:#abcb94}
+.v104-head{display:flex;align-items:end;justify-content:space-between;gap:8px;margin:12px 0}
+.v104-head span{color:#aaff20;letter-spacing:.14em;font-weight:900;font-size:9px}
+.v104-head h2{font-size:21px;font-weight:950;font-style:italic;letter-spacing:-.01em;margin:5px 0}
+.v104-head small{font-size:9px;color:#acbda3}
+.v104-search{display:block;font-size:10px;letter-spacing:.1em;color:#b8e59c;font-weight:900}
+.v104-search input{display:block;width:100%;margin:7px 0 15px;padding:14px 15px;border-radius:10px;border:1px solid #64933b;background:#0b120d;color:#fff;box-shadow:inset 0 2px 8px #0009;font-size:15px}
+.v104-groups{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:thin}
+.v104-groups button{white-space:nowrap;flex:0 0 auto;padding:9px 12px;border:1px solid #577746;border-radius:999px;background:linear-gradient(#1b261d,#0a110b);color:#d8e6ce;font-size:11px;font-weight:900}
+.v104-groups button.selected{background:linear-gradient(#d1ff54,#88db0f);color:#132307;border-color:#c3ff4d;box-shadow:0 0 12px #b3ff2c48}
+.v104-groups span{opacity:.85;margin-left:3px}
+.v104-equip{display:flex;gap:10px;align-items:center;margin:0 0 14px}
+.v104-equip label{font-size:10px;letter-spacing:.08em;font-weight:900;color:#b2dc96}
+.v104-equip select{background:#0f1a12;color:#f2ffea;border:1px solid #638e42;padding:8px;border-radius:8px;font-size:12px;max-width:220px}
+.v104-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.v104-grid .v104-match-count,.v104-grid .v104-more,.v104-grid .v104-empty{grid-column:1/-1}
+.v104-match-count{font-size:10px;color:#b3d398;font-weight:900;letter-spacing:.1em;margin:0 0 2px}
+.v104-grid .v104-tile{display:flex;flex-direction:column;align-items:stretch;text-align:left;padding:0 0 12px;border:1px solid #476934;background:linear-gradient(145deg,#192a1b,#070d08);border-radius:13px;overflow:hidden;min-width:0;box-shadow:0 7px 22px #0007;transition:border-color .15s,transform .15s}
+.v104-grid .v104-tile:hover{border-color:#baff47;transform:translateY(-2px)}
+.v104-art{position:relative;height:160px;overflow:hidden;background:#030704}
+.v104-art>img,.v104-art>.wg-exercise-visual,.v104-art>.exercise-image-error{width:100%!important;height:100%!important;max-height:none!important;object-fit:cover!important;border-radius:0!important}
+.v104-art .wg-exercise-visual img{height:100%!important;width:100%!important;object-fit:contain!important}
+.v104-art .wg-exercise-visual small{display:none}
+.v104-art-tag{position:absolute;bottom:0;left:0;right:0;padding:5px 7px;background:#030704dd;color:#b6f66a;font-size:8px;font-weight:900;letter-spacing:.05em}
+.v104-tile .vault-tile-title{font-weight:900;font-size:13px;padding:12px 10px 3px;color:#f0f5ef}
+.v104-tile>small{padding:0 10px;color:#aebaa9;font-size:11px}
+.v104-tile .vault-tile-link{margin-top:auto;padding:12px 10px 0;color:#b3ff31;font-weight:900;font-size:10px;display:flex;justify-content:space-between}
+.v104-more{text-align:center;margin:10px 0}
+.v104-more button{background:linear-gradient(#baff46,#83ce11);color:#101809;border:0;border-radius:10px;padding:13px 18px;font-weight:900;min-height:44px}
+@media(max-width:750px){.v104-total{grid-template-columns:105px 1fr}.v104-total-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.v104-total-grid>div{padding:7px 2px}.v104-total-grid span{font-size:9px}.v104-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.v104-art{height:145px}.v104-hero{min-height:210px}.v104-hero-text{width:81%}}
+@media(max-width:390px){.v104-hero h1{font-size:31px}.v104-hero-text{padding:16px}.v104-art{height:126px}.v104-total{grid-template-columns:95px 1fr}.v104-total-main{padding:10px}.v104-total-grid b{font-size:16px}.v104-tile .vault-tile-title{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.v104-grid .v104-tile{transition:none}}
