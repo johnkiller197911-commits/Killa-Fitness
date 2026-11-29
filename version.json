@@ -1,10 +1,10 @@
 {
-  "version": "10.4.0",
-  "build": 1040,
+  "version": "10.5.0",
+  "build": 1050,
   "notes": [
-    "Titanium Elite Exercise Vault inspired by approved design, with live catalogue totals and muscle breakdown",
-    "Search, Biceps/Triceps filters, equipment filters, paginated exercise cards, and detail previews",
-    "203 existing exercises retained; existing specific exercise renders used where available; newer entries use anatomy references",
-    "Workout records, training and update logic unchanged"
+    "203 individually named media references: existing 45 dedicated exercise images plus 158 new metallic green 3D-style anatomical SVG illustrations",
+    "Every catalogue exercise has a valid uniquely named visual asset with graceful fallback",
+    "Stylised 3D-look anatomy previews are not verified exercise technique demonstrations; photorealistic 3D-specific motion media is a later production stage",
+    "All workout history, training logic, and update flow retained"
   ]
 }
