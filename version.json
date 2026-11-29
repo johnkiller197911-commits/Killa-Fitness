@@ -1,10 +1,10 @@
 {
-  "version": "10.1.0",
-  "build": 1010,
+  "version": "10.2.0",
+  "build": 1020,
   "notes": [
-    "Upper-body workout library expanded for gym-style machines, cables and free weights",
-    "Configurable equipment filters for World Gym-style training",
-    "Improved workout exercise variety and substitution options",
-    "Workout history and existing session data preserved"
+    "90-second default rest timer (adjustable)",
+    "Automatic incremental load when more than 12 reps are logged with manageable effort",
+    "Beast Mode: 12–26 working sets depending on 30–90 minute sessions",
+    "Gym-equipment-aware single-muscle training and safer substitutions"
   ]
 }

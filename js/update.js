@@ -1,5 +1,5 @@
 (()=>{'use strict';
-const VERSION='10.1.0',BUILD=1010,CHECK_MS=3*60*1000;
+const VERSION='10.2.0',BUILD=1020,CHECK_MS=3*60*1000;
 let checking=false,installing=false,remindUntil=Number(sessionStorage.getItem('killa-update-remind-until'))||0,pending=null,registration=null;
 const activeWorkout=()=>Boolean(typeof state!=='undefined'&&state.draft);
 const dialogOpen=()=>!!document.getElementById('killa-update');
