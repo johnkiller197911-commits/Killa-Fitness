@@ -1,9 +1,10 @@
 {
-  "version": "10.2.1",
-  "build": 1021,
+  "version": "10.3.0",
+  "build": 1030,
   "notes": [
-    "Beast Mode now scales to 5/7/9/11/13 exercises for 30/45/60/75/90 minutes",
-    "15/18/22/26/30 planned working sets with three-set cap per exercise",
-    "Keeps 90-second rest, automatic load increases after more than 12 manageable reps, and existing history"
+    "Beast Mode: 15 distinct exercises at 60 minutes, 18 at 75 and 20 at 90 (subject to equipment availability)",
+    "Working-set targets 24/28/32 for 60/75/90 minute Beast plans; exercises vary between sessions",
+    "Shorter 30/45-minute Beast plans use 8/11 exercises; completion may exceed selected duration",
+    "90-second rest and >12-rep load progression retained; personal workout history unchanged"
   ]
 }
