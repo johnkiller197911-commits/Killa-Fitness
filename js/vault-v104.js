@@ -32,7 +32,7 @@ vaultFilters=function(){
 library=function(){
  const stats=breakdown();
  return '<div class="vault-page v104-vault">'
-  +'<section class="v104-hero"><div class="v104-hero-text"><span class="v104-tag">KILLA FITNESS // TITANIUM ELITE</span><h1><em>3D</em> EXERCISE<br>VAULT</h1><p>Full exercise library · interactive training reference</p><span class="v104-subnote">Real renders where available · anatomy previews for remaining entries</span></div><img src="assets/muscle-chest.webp" alt="Silver anatomical chest illustration" loading="lazy"></section>'
+  +'<section class="v104-hero"><div class="v104-hero-text"><span class="v104-tag">KILLA FITNESS // TITANIUM ELITE</span><h1><em>3D</em> EXERCISE<br>VAULT</h1><p>Full exercise library · interactive training reference</p><span class="v104-subnote">Exercise-specific 3D renders</span></div><img src="assets/muscle-chest.webp" alt="Silver anatomical chest illustration" loading="lazy"></section>'
   +'<section class="v104-total"><div class="v104-total-main"><small>TOTAL EXERCISES</small><strong>'+catalogueCount()+'</strong><span>CATALOGUED MOVEMENTS</span></div><div class="v104-total-grid">'+stats.map(g=>'<div><b>'+g.count+'</b><span>'+esc(g.name)+'</span></div>').join('')+'</div></section>'
   +'<div class="v104-head"><div><span>EXPLORE THE VAULT</span><h2>FIND YOUR NEXT MOVEMENT</h2></div><small>WORKOUT-READY EXERCISES</small></div>'
   +'<label class="v104-search">SEARCH EXERCISES<input id="vaultSearchInput" type="search" placeholder="Search exercises, equipment, muscle…" value="'+esc(vaultSearch)+'" oninput="killaVaultSearch(this.value)"></label>'
