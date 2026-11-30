@@ -1,7 +1,7 @@
 {
-  "version": "10.6.5",
-  "build": 1065,
+  "version": "10.6.6",
+  "build": 1066,
   "notes": [
-    "Welcome Back restores your session totals, weekly goal, working sets, strength progress, coach feedback and last session on Home."
+    "Welcome Back now features the lime-highlighted chest artwork behind your dashboard stats."
   ]
 }

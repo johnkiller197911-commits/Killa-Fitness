@@ -1,7 +1,7 @@
 
 /* Information dashboard */
 .v106-home{max-width:1120px;margin:auto;padding:0 3px 30px;display:grid;gap:12px;color:#f1f8ee}
-.v106-hero{position:relative;min-height:260px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 20px;border-radius:17px;border:1px solid #709d35;background:linear-gradient(90deg,#020604f2,#030805d6 50%,#050a052e),linear-gradient(0deg,#040704b8,transparent 65%),url('../hero-athlete.jpg') center 34%/cover no-repeat;box-shadow:0 14px 30px #0009,0 0 20px #a6f72b22}
+.v106-hero{position:relative;min-height:260px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 20px;border-radius:17px;border:1px solid #709d35;background:linear-gradient(90deg,#030503b3,transparent 78%),linear-gradient(0deg,#030503ba,transparent 65%),url('../assets/welcome-lime-chest.png') center 48%/cover no-repeat;box-shadow:0 14px 30px #0009,0 0 20px #a6f72b22}
 .v106-hero:after{content:"";position:absolute;bottom:0;left:8%;right:8%;height:3px;background:linear-gradient(90deg,transparent,#baff29,transparent);box-shadow:0 0 18px #a9ff20}
 .v106-hero>small{font-size:10px;letter-spacing:.23em;color:#baff4d;font-weight:900}
 .v106-hero h1{font-size:clamp(38px,6.4vw,72px)!important;font-weight:1000;font-style:italic;line-height:1!important;letter-spacing:-.05em;margin:12px 0!important;text-shadow:0 5px 17px #000}
