@@ -1,7 +1,7 @@
 {
-  "version": "10.5.5",
-  "build": 1055,
+  "version": "10.5.6",
+  "build": 1056,
   "notes": [
-    "Refined the header logo with satin silver and muted green."
+    "The header logo now spans the phone screen, with status and install controls beneath it."
   ]
 }
