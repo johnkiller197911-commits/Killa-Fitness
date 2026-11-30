@@ -1,7 +1,7 @@
 {
-  "version": "10.6.8",
-  "build": 1068,
+  "version": "10.6.9",
+  "build": 1069,
   "notes": [
-    "Home replaces kilogram volume with weekly working set volume. Workout summaries compare completed sets with your last session for the same muscle and highlight increases."
+    "Exercise screens show last performance and a target for today. Progress includes working-set charts and session history filtered by muscle group."
   ]
 }

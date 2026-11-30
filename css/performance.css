@@ -224,3 +224,5 @@
 
 /* V9.0.4: prevent Android PWA pull-to-refresh while preserving normal scrolling. */
 html,body{overscroll-behavior-y:none}
+
+.target-panel{border-color:#87c52c;background:linear-gradient(110deg,#172416,#09100b)}.target-panel strong{color:#baff35}.muscle-history-entry{padding:12px 0;border-bottom:1px solid #3b4938}.muscle-history-entry div{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.muscle-history-entry strong{color:#f1f7ed}.muscle-history-entry small,.muscle-history-entry p{color:#b9c6b5}.muscle-history-entry p{line-height:1.6;margin:6px 0 0}
