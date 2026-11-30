@@ -1,7 +1,7 @@
 {
-  "version": "10.6.9",
-  "build": 1069,
+  "version": "10.7.0",
+  "build": 1070,
   "notes": [
-    "Exercise screens show last performance and a target for today. Progress includes working-set charts and session history filtered by muscle group."
+    "Workout exercises now have a minimum of 3 working sets, with up to 4 in generated plans. Saved program exercises under 3 sets are raised to 3 when edited or started."
   ]
 }
