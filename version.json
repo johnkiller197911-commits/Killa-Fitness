@@ -1,9 +1,7 @@
 {
-  "version": "10.6.1",
-  "build": 1061,
+  "version": "10.6.2",
+  "build": 1062,
   "notes": [
-    "Restore known working metallic full-width KILLA FITNESS logo on the app header",
-    "Ensure visible responsive header on all screens and add fallback text if image loading fails",
-    "Keep premium V10.6 Home layout, six navigation buttons and workout history unchanged"
+    "Workout time includes time spent in other apps or with your phone locked. Use Pause session to pause it yourself."
   ]
 }
