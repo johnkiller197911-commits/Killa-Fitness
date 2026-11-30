@@ -1,7 +1,7 @@
 {
-  "version": "10.6.4",
-  "build": 1064,
+  "version": "10.6.5",
+  "build": 1065,
   "notes": [
-    "New chrome and lime Home with one-tap Start or Resume, weekly training stats and five navigation tabs."
+    "Welcome Back restores your session totals, weekly goal, working sets, strength progress, coach feedback and last session on Home."
   ]
 }
