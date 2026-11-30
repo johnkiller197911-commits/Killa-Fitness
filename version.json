@@ -1,10 +1,8 @@
 {
-  "version": "10.5.0",
-  "build": 1050,
+  "version": "10.5.1",
+  "build": 1051,
   "notes": [
-    "203 individually named media references: existing 45 dedicated exercise images plus 158 new metallic green 3D-style anatomical SVG illustrations",
-    "Every catalogue exercise has a valid uniquely named visual asset with graceful fallback",
-    "Stylised 3D-look anatomy previews are not verified exercise technique demonstrations; photorealistic 3D-specific motion media is a later production stage",
-    "All workout history, training logic, and update flow retained"
+    "Added 7 dedicated exercise renders.",
+    "The Exercise Vault and workout screens use the new WebP assets."
   ]
 }

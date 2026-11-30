@@ -1,11 +1,9 @@
 /* KILLA FITNESS V10.4 | Titanium Exercise Vault.
   Preserves all exercise names, workout storage, progression and training modes.
-  Existing 45 dedicated exercise visuals render where available; new entries show
-  honest anatomy placeholders until dedicated images are created. */
+  Dedicated exercise renders appear where available. */
 (()=>{
 'use strict';
 const equipmentList=['All','Barbell','Dumbbells','Cable','Machine','Smith Machine','Plate Loaded','Bodyweight'];
-const classicCount=45;
 let vaultEquipment='All',vaultLimit=24;
 const armType=n=>/curl|biceps|preacher|hammer|spider|zottman|drag curl|wrist curl/i.test(n)&&!/triceps/i.test(n)?'Biceps':'Triceps';
 const groupName=x=>x[1]==='Arms'?armType(x[0]):x[1];
@@ -44,7 +42,7 @@ library=function(){
 libraryCards=function(){
  const all=matches(),shown=all.slice(0,vaultLimit);
  const cards=shown.map(({x,i})=>{
-  const dedicated=i<classicCount,sub=groupName(x);
+  const dedicated=killaRenderedExercises.has(exerciseImageSlug(x[0])),sub=groupName(x);
   return '<button type="button" class="vault-tile v104-tile" onclick="exerciseDetails('+i+')" aria-label="View '+esc(x[0])+' details">'
    +'<div class="v104-art">'+visualFor(x[0])+'<span class="v104-art-tag">'+(dedicated?'EXERCISE RENDER':'ANATOMY REFERENCE')+'</span></div>'
    +'<span class="vault-tile-title">'+esc(x[0])+'</span>'
