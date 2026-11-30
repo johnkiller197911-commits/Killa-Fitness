@@ -1,7 +1,7 @@
 {
-  "version": "10.6.3",
-  "build": 1063,
+  "version": "10.6.4",
+  "build": 1064,
   "notes": [
-    "Enable rest alerts beside your workout timer for a phone notification with your next set and a Resume workout action."
+    "New chrome and lime Home with one-tap Start or Resume, weekly training stats and five navigation tabs."
   ]
 }
