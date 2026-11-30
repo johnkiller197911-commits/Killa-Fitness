@@ -1,0 +1,4 @@
+[build]
+  base = "server"
+  publish = "public"
+  functions = "functions"
