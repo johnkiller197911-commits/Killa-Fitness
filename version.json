@@ -1,6 +1,6 @@
 {
-  "version": "10.5.2",
-  "build": 1052,
+  "version": "10.5.3",
+  "build": 1053,
   "notes": [
     "Added 120 dedicated exercise renders.",
     "The Exercise Vault and workout screens use the new WebP assets."
