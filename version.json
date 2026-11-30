@@ -1,7 +1,7 @@
 {
-  "version": "10.6.7",
-  "build": 1067,
+  "version": "10.6.8",
+  "build": 1068,
   "notes": [
-    "Home returns to an information-rich Welcome Back dashboard with the chest artwork, workout stats, activity, strength progress, coach feedback and last workout."
+    "Home replaces kilogram volume with weekly working set volume. Workout summaries compare completed sets with your last session for the same muscle and highlight increases."
   ]
 }
