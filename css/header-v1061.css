@@ -1,0 +1,8 @@
+
+/* V10.6.1: restore reliable full-width KILLA logo and keep header above Home */
+header.brand-header{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;min-height:90px!important;height:auto!important;position:relative!important;visibility:visible!important;opacity:1!important;overflow:visible!important;z-index:5!important;padding:env(safe-area-inset-top,0px) 0 0!important;background:#030503!important;border-bottom:2px solid #a5eb2e!important}
+header.brand-header>a{display:block!important;position:relative!important;width:100%!important;max-width:100%!important;margin:0!important;padding:0!important;min-height:65px!important;flex:none!important;overflow:hidden!important;background:radial-gradient(ellipse at center,#1b2818,#030604 75%)!important}
+header.brand-header>a>img{display:block!important;width:100%!important;max-width:100%!important;min-width:0!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center!important;opacity:1!important;visibility:visible!important;margin:0!important}
+header.brand-header .header-actions{align-self:stretch!important;display:flex!important;justify-content:flex-end!important;min-height:24px!important;background:#080e09!important}
+header.brand-header>a.killa-logo-fallback:after{content:"KILLA FITNESS";display:flex;align-items:center;justify-content:center;min-height:90px;color:#aaff25;font-size:clamp(30px,8vw,52px);font-style:italic;font-weight:1000;letter-spacing:-.05em;text-shadow:1px 1px 0 #e5e9e0,0 0 18px #a2ff284c}
+@media(max-width:440px){header.brand-header>a{min-height:70px!important}header.brand-header>a>img{min-height:70px!important}}

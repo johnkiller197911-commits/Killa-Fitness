@@ -1,10 +1,9 @@
 {
-  "version": "10.6.0",
-  "build": 1060,
+  "version": "10.6.1",
+  "build": 1061,
   "notes": [
-    "Approved premium Home dashboard: cinematic welcome and six metallic neon-green metric cards",
-    "Uses real saved workouts, session volume, muscle sets, nutrition and activity data—no fictional statistics",
-    "Existing metallic barbell logo header and six bottom navigation buttons retained unchanged",
-    "Workout engine, data storage, rest timer, progressive overload, Beast Mode and exercise vault unchanged"
+    "Restore known working metallic full-width KILLA FITNESS logo on the app header",
+    "Ensure visible responsive header on all screens and add fallback text if image loading fails",
+    "Keep premium V10.6 Home layout, six navigation buttons and workout history unchanged"
   ]
 }
