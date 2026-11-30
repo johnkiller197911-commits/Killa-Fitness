@@ -1,7 +1,9 @@
 {
-  "version": "10.5.6",
-  "build": 1056,
+  "version": "10.5.7",
+  "build": 1057,
   "notes": [
-    "The header logo now spans the phone screen, with status and install controls beneath it."
+    "Installed new metallic silver and neon-green KILLA FITNESS barbell logo supplied by the user",
+    "Full-width responsive app header uses the updated image, preserved existing menus and workout data",
+    "Offline service-worker cache refreshed and update prompt version advanced"
   ]
 }
