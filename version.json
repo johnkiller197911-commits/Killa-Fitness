@@ -1,7 +1,7 @@
 {
-  "version": "10.7.0",
-  "build": 1070,
+  "version": "10.7.1",
+  "build": 1071,
   "notes": [
-    "Workout exercises now have a minimum of 3 working sets, with up to 4 in generated plans. Saved program exercises under 3 sets are raised to 3 when edited or started."
+    "Logged sets now flag rep or load personal bests and show them in the session summary. Progress keeps the muscle-filtered workout history."
   ]
 }
