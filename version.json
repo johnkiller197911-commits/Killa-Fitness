@@ -1,7 +1,7 @@
 {
-  "version": "10.6.6",
-  "build": 1066,
+  "version": "10.6.7",
+  "build": 1067,
   "notes": [
-    "Welcome Back now features the lime-highlighted chest artwork behind your dashboard stats."
+    "Home returns to an information-rich Welcome Back dashboard with the chest artwork, workout stats, activity, strength progress, coach feedback and last workout."
   ]
 }
