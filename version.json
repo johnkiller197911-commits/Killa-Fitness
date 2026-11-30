@@ -1,8 +1,7 @@
 {
-  "version": "10.5.4",
-  "build": 1054,
+  "version": "10.5.5",
+  "build": 1055,
   "notes": [
-    "Added 158 dedicated WebP renders covering every non-leg exercise.",
-    "The Exercise Vault and workout screens use the new renders, with an offline media cache."
+    "Refined the header logo with satin silver and muted green."
   ]
 }
