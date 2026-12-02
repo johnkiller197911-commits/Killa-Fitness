@@ -1,7 +1,9 @@
 {
-  "version": "10.7.1",
-  "build": 1071,
+  "version": "10.8.0",
+  "build": 1080,
   "notes": [
-    "Logged sets now flag rep or load personal bests and show them in the session summary. Progress keeps the muscle-filtered workout history."
+    "Reference-inspired cinematic landing page with metallic-green header, large Welcome Back hero, live weekly stats and training focus",
+    "Working Start/Resume Training, weekly completion list and actual logged-set progress graph",
+    "Preserves five-button navigation, personal history, workout generator and offline update mechanisms"
   ]
 }
