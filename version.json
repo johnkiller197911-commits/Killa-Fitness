@@ -1,8 +1,8 @@
 {
-  "version": "10.8.3",
-  "build": 1083,
+  "version": "10.8.4",
+  "build": 1084,
   "notes": [
-    "Chrome home screen with the original barbell header and Welcome Back artwork.",
-    "Weekly workouts, training focus and set volume use your logged sessions."
+    "Resume Training now blends into the illuminated chrome bar.",
+    "Dashboard cards now have angled steel bevels and a lime inner edge."
   ]
 }
