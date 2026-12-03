@@ -1,0 +1,43 @@
+/* Reframe the Home athlete on the right of each submenu's existing heading. */
+:root {
+  --submenu-scene:
+    linear-gradient(90deg,#070c08 0%,rgba(7,12,8,.97) 12%,rgba(7,12,8,.7) 38%,rgba(7,12,8,.12) 72%),
+    linear-gradient(0deg,#070c08 0%,transparent 22%),
+    url('../assets/submenu-athlete.webp');
+}
+#screen:not(:has(.k108-home)) :is(.tx-page,.command-centre,.v5-command),
+#screen :is(.v6-progress-heading,.workout-top,.v5-victory,.v104-hero),
+#screen > h1:first-child,
+#modal[open] {
+  --scene-height:clamp(160px,44vw,240px);
+  background-color:#070c08;
+  background-image:var(--submenu-scene) !important;
+  background-position:top right !important;
+  background-repeat:no-repeat !important;
+  background-size:calc(var(--scene-height) * 1.15) var(--scene-height),100% var(--scene-height),auto var(--scene-height) !important;
+}
+#screen :is(.tx-page,.command-centre,.v5-command) > h1 {
+  max-width:67%;
+  margin-block:.3em;
+  text-wrap:balance;
+}
+#screen :is(.tx-page,.command-centre,.v5-command) > h1 + p {
+  max-width:69%;
+  text-shadow:0 1px 3px #000;
+}
+#screen :is(.tx-page,.command-centre,.v5-command) {
+  padding-top:12px;
+}
+#screen > h1:first-child,#screen :is(.v6-progress-heading,.workout-top,.v104-hero,.v5-victory) {
+  min-height:var(--scene-height);
+  padding:clamp(10px,3vw,22px);
+  box-sizing:border-box;
+}
+#screen > h1:first-child {display:flex;align-items:center;padding-right:32%}
+#screen .v104-hero > img {visibility:hidden}
+#modal[open] {
+  --scene-height:100px;
+  --submenu-scene:linear-gradient(90deg,#0b100c 8%,rgba(11,16,12,.9) 43%,rgba(11,16,12,.55)),
+    linear-gradient(0deg,#0b100c,transparent 65%),url('../assets/submenu-athlete.webp');
+  background-color:#0b100c;
+}
