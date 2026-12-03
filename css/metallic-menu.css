@@ -7,7 +7,10 @@
 }
 body #nav button,
 body #screen :is(.command-tile,.tx-feature,.tx-program,.tx-day,.tx-muscle-tile,.smart-chip,.vault-tile,.anatomy-muscle,.swap-tile,.queue-item,.k1081-link),
-body #screen :is(.tx-quick-grid,.tx-mode-list,.vault-tabs,.vault-filters,.v104-groups,.wg-equip-grid) button {
+/* Home artwork, diagram hotspots and destructive actions have their own states. */
+body #screen button:not(:where(.k108-home *, .anatomy-map-hotspots *, .set-dots *, .danger)),
+body :is(#modal,#timer) button:not(.danger),
+body :is(#screen,#modal) select {
   background: var(--menu-face) padding-box, var(--menu-edge) border-box !important;
   border: 2px solid transparent !important;
   border-radius: 0 !important;
@@ -16,13 +19,17 @@ body #screen :is(.tx-quick-grid,.tx-mode-list,.vault-tabs,.vault-filters,.v104-g
   color: #f0f7e6;
 }
 body #nav button.active,
-body #screen :is(.selected,.active,.wg-on):is(button,.queue-item),
-body #screen .tx-mode-list button[aria-pressed=true] {
+body :is(#screen,#modal) button:is(.selected,.active,.on,.wg-on,.primary,[aria-pressed="true"],[aria-selected="true"]):not(.danger),
+body #screen .queue-item.selected {
   background: var(--menu-active) padding-box,linear-gradient(135deg,#efffa7,#a1ed27 47%,#81be25) border-box !important;
   color: #e5ff9d !important;
   box-shadow: inset 0 0 9px #b2fa374a !important;
 }
-body #nav button:focus-visible,body #screen button:focus-visible {
+body :is(#screen,#modal) select option {
+  background-color: #14270f;
+  color: #f0f7e6;
+}
+body :is(#screen,#nav,#modal,#timer) :is(button,select):focus-visible {
   outline: 2px solid #f4ffae;
   outline-offset: -4px;
 }
