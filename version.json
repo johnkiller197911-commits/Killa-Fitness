@@ -1,9 +1,9 @@
 {
-  "version": "10.8.1",
-  "build": 1081,
+  "version": "10.8.2",
+  "build": 1082,
   "notes": [
-    "Cinematic Home now retains all original dashboard information: Muscle Activity, Set Volume, Coach Feedback and Last Completed Session",
-    "Approved aggressive italic title style, angular green metallic panels and redesigned full-width chrome barbell header",
-    "Live data, navigation, training generator and local workout history preserved"
+    "Rebuilt Home styling to match approved screenshot: full-width cinematic hero, brush-like welcome display, chromed header, angular stats, dual cards and vivid launch button",
+    "Retains dynamic weekly progress, Today's Focus, Train launch, working-set chart, muscle activity, set volume, coaching and last completed session",
+    "All workout history, generator functionality and five-tab navigation unchanged"
   ]
 }

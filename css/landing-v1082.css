@@ -1,0 +1,101 @@
+/* KILLA FITNESS V10.8.2 — screenshot-match Home, preserving all live content.
+  Source image remains the existing approved offline-ready bodybuilder artwork.
+  Only affects #home; Train, history, session data and generator remain unchanged. */
+:root{--k-screen-lime:#aaff19;--k-screen-dark:#020503}
+body:has(.k108-home){background:#010401!important}
+body:has(.k108-home) #screen{padding:0 0 calc(136px + env(safe-area-inset-bottom,0px))!important;background:radial-gradient(ellipse at center top,#18300d22,#010302 77%)!important}
+body:has(.k108-home) .k108-home{display:flex!important;flex-direction:column!important;gap:0!important;width:100%!important;max-width:920px!important;margin:0 auto!important;color:#fff;font-family:Arial,"Arial Narrow",sans-serif!important}
+body:has(.k108-home) header.brand-header{padding:0!important;background:#030604!important;border-bottom:2px solid #a8ff25!important;box-shadow:0 4px 16px #9aff2444!important}
+body:has(.k108-home) header.brand-header>a{display:block!important;min-height:100px!important;border:0!important;border-top:2px solid #b8ff3d!important;border-bottom:1px solid #aeff28!important;background:linear-gradient(130deg,#0a0d0b,#263527 17%,#010402 39%,#020603 64%,#243626 85%,#070908)!important;overflow:hidden!important;box-shadow:0 0 31px #aaff2647,inset 0 0 30px #abff211b!important}
+body:has(.k108-home) header.brand-header>a>img{display:block!important;width:100%!important;height:auto!important;min-height:105px!important;max-height:210px!important;object-fit:contain!important;filter:drop-shadow(0 0 11px #aeff2e58)!important}
+body:has(.k108-home) header.brand-header>a:before,body:has(.k108-home) header.brand-header>a:after{display:block!important;top:0!important;height:100%!important;width:13%!important;background:linear-gradient(125deg,#596c60,#0b0e0b 31%,#192a1a 51%,transparent)!important;border-top:3px solid #bcff38!important;border-bottom:2px solid #aaff27!important;opacity:.85!important}
+body:has(.k108-home) header.brand-header .header-actions{padding:2px 13px!important;min-height:26px!important;border:0!important;background:#030604!important;color:#def2d4;font-size:11px}
+body:has(.k108-home) .k108-hero{height:auto!important;min-height:550px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:
+ linear-gradient(0deg,#010401 0%,#02050206 34%,transparent 65%),
+ linear-gradient(90deg,#01040294 0%,#01040229 55%,#01040200 100%),
+ url('../assets/welcome-lime-chest.png') 60% 31%/cover no-repeat!important;
+ overflow:hidden!important}
+body:has(.k108-home) .k108-hero:before{background:radial-gradient(ellipse at 50% 44%,#58bf082b,transparent 67%)!important}
+body:has(.k108-home) .k108-hero:after{left:4%!important;right:4%!important;bottom:0!important;height:3px!important}
+body:has(.k108-home) .k108-hero-copy{position:relative!important;z-index:2!important;padding:46px 5% 205px!important;min-height:390px!important;display:flex!important;flex-direction:column!important;justify-content:center!important}
+body:has(.k108-home) .k108-title{margin:0!important;transform:rotate(-5deg) skew(-7deg)!important;align-items:flex-start!important;filter:drop-shadow(4px 7px 0 #0009) drop-shadow(0 0 14px #030503)!important}
+body:has(.k108-home) .k108-title .k108-welcome{font-family:Impact,"Arial Black",Arial,sans-serif!important;font-weight:1000!important;letter-spacing:-.035em!important;font-size:clamp(64px,10.3vw,112px)!important;line-height:.88!important;color:#fafefa!important;font-style:italic!important;-webkit-text-stroke:.5px white;text-shadow:2px 3px 0 #3b423d,0 0 23px #ffffff4d!important}
+body:has(.k108-home) .k108-title strong{font-family:Impact,"Arial Black",Arial,sans-serif!important;letter-spacing:-.06em!important;font-size:clamp(82px,14vw,150px)!important;line-height:.86!important;color:#aaff14!important;-webkit-text-stroke:0!important;text-shadow:3px 3px 0 #183008,0 0 24px #8bfb0469!important;margin-left:16px!important}
+body:has(.k108-home) .k108-title strong:after{content:"";display:block;width:100%;height:7px;transform:skew(-24deg) rotate(-2deg);background:linear-gradient(90deg,transparent,#aaff1b 18%,#aaff1b 90%,transparent);box-shadow:0 3px 9px #75ee06;position:relative;top:4px}
+body:has(.k108-home) .k108-hero-copy p{font-weight:1000!important;font-size:clamp(9px,1.55vw,17px)!important;letter-spacing:.11em!important;white-space:nowrap!important;margin:24px 0 0!important;color:#f8fff3!important;text-shadow:2px 3px 5px #000c}
+body:has(.k108-home) .k108-hero-copy p i{color:#acff15!important}
+body:has(.k108-home) .k108-hero-stats{left:4%!important;right:4%!important;bottom:17px!important;min-height:101px!important;border:2px solid #b2ff3b!important;background:linear-gradient(180deg,#0b190ccc,#030603ef)!important;clip-path:polygon(4% 0,96% 0,100% 28%,100% 74%,96% 100%,4% 100%,0 74%,0 28%)!important;box-shadow:inset 0 0 25px #86fd141c,0 0 20px #83ff2892!important;backdrop-filter:blur(4px)}
+body:has(.k108-home) .k108-hero-stats>div{padding:18px 6px!important;border-right:1px solid #a5ff3caa!important;gap:3px 9px!important}
+body:has(.k108-home) .k108-hero-stats>div:last-child{border:0!important}
+body:has(.k108-home) .k108-hero-stats strong{font-family:Impact,"Arial Black",sans-serif!important;font-size:clamp(28px,5vw,51px)!important;color:#fff!important;font-style:italic!important}
+body:has(.k108-home) .k108-hero-stats small{font-size:clamp(9px,1.4vw,15px)!important;white-space:nowrap!important;color:#f8fff1!important}
+body:has(.k108-home) .k108-hero-stats .k108-icon{font-size:clamp(19px,3.4vw,36px)!important;color:#b0ff23!important}
+body:has(.k108-home) .k108-duo{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin:12px 3% 15px!important}
+body:has(.k108-home) .k108-panel{min-width:0!important;min-height:250px!important;border:2px solid #b5ff38!important;background:linear-gradient(155deg,#142316,#040705 45%,#010302)!important;clip-path:polygon(5% 0,95% 0,100% 7%,100% 93%,95% 100%,5% 100%,0 93%,0 7%)!important;box-shadow:inset 0 0 26px #9fff281e,0 0 20px #78ff237c!important}
+body:has(.k108-home) .k108-panel-head{min-height:53px!important;padding:8px 13px!important;border-bottom:2px solid #7bd426!important;background:linear-gradient(#141b16,#010402)!important;gap:8px!important}
+body:has(.k108-home) .k108-panel-head h2,body:has(.k108-home) .k108-progress-head h2{font-family:Impact,"Arial Black",Arial,sans-serif!important;font-size:clamp(13px,2.4vw,23px)!important;letter-spacing:0!important;font-style:italic!important;text-shadow:1px 2px 2px #000!important}
+body:has(.k108-home) .k108-panel-head span{color:#b4ff22!important}
+body:has(.k108-home) .k108-week{padding:13px 8px!important;gap:9px!important;min-height:195px!important}
+body:has(.k108-home) .k108-ring{width:min(45%,170px)!important;aspect-ratio:1!important;box-shadow:0 0 20px #aeff345e!important}
+body:has(.k108-home) .k108-ring strong{color:#fff!important;font-family:Impact,"Arial Black",sans-serif!important}
+body:has(.k108-home) .k108-list{font-size:clamp(10px,1.85vw,16px)!important;gap:10px!important}
+body:has(.k108-home) .k108-list span.done{background:#aaff2a!important;border-color:#daff7f!important;box-shadow:0 0 11px #baff38!important}
+body:has(.k108-home) .k108-focus{min-height:197px!important;position:relative!important;padding:10px!important}
+body:has(.k108-home) .k108-focus img{max-height:133px!important;width:70%!important;filter:drop-shadow(0 0 17px #9aff396d)!important}
+body:has(.k108-home) .k108-focus strong{font-family:Impact,"Arial Black",Arial,sans-serif!important;font-size:clamp(28px,4vw,54px)!important;color:#adff24!important;font-style:italic!important;text-shadow:1px 2px 0 #29470d!important}
+body:has(.k108-home) .k108-focus small{font-size:clamp(9px,1.3vw,13px)!important}
+body:has(.k108-home) .k108-launch{width:94%!important;margin:0 auto 12px!important;min-height:116px!important;border:3px solid #caff5b!important;background:linear-gradient(180deg,#357b08 2%,#83da0f 39%,#234e04 68%,#061706 100%)!important;clip-path:polygon(5% 0,95% 0,100% 27%,100% 73%,95% 100%,5% 100%,0 73%,0 27%)!important;box-shadow:inset 0 2px 12px #eeffa8,0 0 22px #8eff25b3!important}
+body:has(.k108-home) .k108-launch strong{font-family:Impact,"Arial Black",Arial,sans-serif!important;color:#fcfffa!important;letter-spacing:.005em!important;font-size:clamp(25px,5.5vw,59px)!important;font-style:italic!important;text-shadow:0 4px 5px #061400!important}
+body:has(.k108-home) .k108-launch small{color:#b6ff41!important;font-size:clamp(9px,1.8vw,16px)!important;letter-spacing:.18em!important}
+body:has(.k108-home) .k108-launch b{background:radial-gradient(circle,#8fdf0b,#23540a)!important;border:3px solid #e6ff78!important;box-shadow:0 0 12px #dfff71!important}
+body:has(.k108-home) .k108-progress{width:94%!important;margin:0 auto 16px!important;min-height:145px!important;border:2px solid #abff29!important;background:linear-gradient(160deg,#0e200e,#030703 70%)!important;box-shadow:0 0 25px #9dff2e70,inset 0 0 17px #a3ff261e!important;clip-path:polygon(3% 0,97% 0,100% 9%,100% 91%,97% 100%,3% 100%,0 91%,0 9%)!important}
+body:has(.k108-home) .k108-progress-head{background:transparent!important;border:0!important;min-height:43px!important}
+body:has(.k108-home) .k108-trend{padding:0 8px 10px 17px!important}
+body:has(.k108-home) .k108-trend svg{height:92px!important}
+body:has(.k108-home) .k108-change strong{font-family:Impact,"Arial Black",Arial,sans-serif!important;font-size:clamp(28px,4vw,42px)!important;color:#aeff2c!important}
+body:has(.k108-home) .k1081-intro,body:has(.k108-home) .k1081-extras{width:94%!important;margin-left:auto!important;margin-right:auto!important}
+body:has(.k108-home) .k1081-intro{margin-top:14px!important}
+body:has(.k108-home) .k1081-panel{box-shadow:0 0 18px #aaff2a58,inset 0 0 18px #8bff2517!important}
+body:has(.k108-home) .k108-footer-label{margin:20px auto!important}
+body:has(.k108-home) #nav{background:linear-gradient(180deg,#182319,#030603)!important;border:2px solid #a9ff24!important;box-shadow:0 0 20px #a6ff306b!important}
+body:has(.k108-home) #nav button{background:linear-gradient(180deg,#1a221b,#040806)!important;clip-path:polygon(15% 0,85% 0,100% 18%,100% 82%,85% 100%,15% 100%,0 82%,0 18%)!important}
+body:has(.k108-home) #nav button.active{background:linear-gradient(180deg,#4f8810,#10240b)!important;border:1px solid #baff40!important}
+@media(max-width:650px){
+body:has(.k108-home) .k108-hero{min-height:443px!important;background-position:59% 29%!important}
+body:has(.k108-home) .k108-hero-copy{padding:36px 5% 144px!important;min-height:344px!important}
+body:has(.k108-home) .k108-title .k108-welcome{font-size:clamp(55px,11vw,72px)!important}
+body:has(.k108-home) .k108-title strong{font-size:clamp(72px,17vw,107px)!important}
+body:has(.k108-home) .k108-hero-copy p{font-size:clamp(7px,2.2vw,12px)!important;margin-top:18px!important;letter-spacing:.07em!important}
+body:has(.k108-home) .k108-hero-stats{bottom:9px!important;left:2.5%!important;right:2.5%!important;min-height:78px!important}
+body:has(.k108-home) .k108-hero-stats>div{padding:12px 3px!important;gap:2px 4px!important}
+body:has(.k108-home) .k108-hero-stats strong{font-size:clamp(21px,6vw,32px)!important}
+body:has(.k108-home) .k108-hero-stats .k108-icon{font-size:17px!important}
+body:has(.k108-home) .k108-hero-stats small{font-size:clamp(7px,2vw,10px)!important;letter-spacing:0!important}
+body:has(.k108-home) .k108-duo{margin:8px 2.5% 12px!important;gap:7px!important}
+body:has(.k108-home) .k108-panel{min-height:207px!important}
+body:has(.k108-home) .k108-panel-head{min-height:44px!important;padding:6px!important;gap:3px!important}
+body:has(.k108-home) .k108-panel-head h2{font-size:clamp(11px,3vw,16px)!important}
+body:has(.k108-home) .k108-panel-head span{font-size:17px!important}
+body:has(.k108-home) .k108-week{min-height:165px!important;padding:8px 3px!important;gap:5px!important}
+body:has(.k108-home) .k108-ring{width:min(49%,102px)!important}
+body:has(.k108-home) .k108-ring:before{inset:9px!important}
+body:has(.k108-home) .k108-ring strong{font-size:22px!important}
+body:has(.k108-home) .k108-ring small{font-size:8px!important}
+body:has(.k108-home) .k108-list{font-size:10px!important;gap:6px!important}
+body:has(.k108-home) .k108-list span{width:14px!important;height:14px!important;font-size:10px!important}
+body:has(.k108-home) .k108-focus{min-height:161px!important}
+body:has(.k108-home) .k108-focus img{height:100px!important;width:75%!important}
+body:has(.k108-home) .k108-focus strong{font-size:26px!important}
+body:has(.k108-home) .k108-focus small{font-size:8px!important}
+body:has(.k108-home) .k108-launch{min-height:82px!important;padding:9px 12px!important;border-width:2px!important}
+body:has(.k108-home) .k108-launch strong{font-size:clamp(18px,5vw,31px)!important}
+body:has(.k108-home) .k108-launch b{width:43px!important;font-size:20px!important}
+body:has(.k108-home) .k108-progress{min-height:130px!important}
+body:has(.k108-home) .k108-progress-head{min-height:36px!important}
+body:has(.k108-home) .k108-progress-head h2{font-size:14px!important}
+body:has(.k108-home) .k108-trend svg{height:76px!important}
+body:has(.k108-home) .k108-change strong{font-size:23px!important}
+body:has(.k108-home) header.brand-header>a{min-height:85px!important}
+}
+@media(max-width:380px){body:has(.k108-home) .k108-title .k108-welcome{font-size:49px!important}body:has(.k108-home) .k108-title strong{font-size:72px!important}body:has(.k108-home) .k108-hero-copy p{font-size:7px!important}}
+@media(prefers-reduced-motion:reduce){body:has(.k108-home) *{animation:none!important;transition:none!important}}
