@@ -1,9 +1,8 @@
 {
-  "version": "10.8.2",
-  "build": 1082,
+  "version": "10.8.3",
+  "build": 1083,
   "notes": [
-    "Rebuilt Home styling to match approved screenshot: full-width cinematic hero, brush-like welcome display, chromed header, angular stats, dual cards and vivid launch button",
-    "Retains dynamic weekly progress, Today's Focus, Train launch, working-set chart, muscle activity, set volume, coaching and last completed session",
-    "All workout history, generator functionality and five-tab navigation unchanged"
+    "Chrome home screen with the original barbell header and Welcome Back artwork.",
+    "Weekly workouts, training focus and set volume use your logged sessions."
   ]
 }
