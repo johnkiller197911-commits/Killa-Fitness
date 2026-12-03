@@ -1,8 +1,7 @@
 {
-  "version": "10.8.4",
-  "build": 1084,
+  "version": "10.8.5",
+  "build": 1085,
   "notes": [
-    "Resume Training now blends into the illuminated chrome bar.",
-    "Dashboard cards now have angled steel bevels and a lime inner edge."
+    "Metallic-green menu boxes with polished bevels and a brighter lime selection across the dashboard and training menus."
   ]
 }

@@ -1,0 +1,35 @@
+/* A shared green metal face and polished bevel for navigation surfaces. */
+:root {
+  --menu-face: linear-gradient(163deg, #677d48 0%, #344c26 8%, #253b1d 25%, #14270f 49%, #0c190a 51%, #192d12 82%, #283c1c 100%);
+  --menu-edge: linear-gradient(128deg, #e3f7bd, #839a66 14%, #374930 31%, #b5da83 51%, #46573a 67%, #a7ba8f 90%, #32402a);
+  --menu-active: linear-gradient(162deg, #829d42, #436b18 18%, #233e0d 47%, #162b08 50%, #314c13);
+  --menu-cut: polygon(7px 0,calc(100% - 7px) 0,100% 7px,100% calc(100% - 7px),calc(100% - 7px) 100%,7px 100%,0 calc(100% - 7px),0 7px);
+}
+body #nav button,
+body #screen :is(.command-tile,.tx-feature,.tx-program,.tx-day,.tx-muscle-tile,.smart-chip,.vault-tile,.anatomy-muscle,.swap-tile,.queue-item,.k1081-link),
+body #screen :is(.tx-quick-grid,.tx-mode-list,.vault-tabs,.vault-filters,.v104-groups,.wg-equip-grid) button {
+  background: var(--menu-face) padding-box, var(--menu-edge) border-box !important;
+  border: 2px solid transparent !important;
+  border-radius: 0 !important;
+  clip-path: var(--menu-cut);
+  box-shadow: inset 0 1px 0 #c6eb9550, inset 0 -2px 0 #060f07 !important;
+  color: #f0f7e6;
+}
+body #nav button.active,
+body #screen :is(.selected,.active,.wg-on):is(button,.queue-item),
+body #screen .tx-mode-list button[aria-pressed=true] {
+  background: var(--menu-active) padding-box,linear-gradient(135deg,#efffa7,#a1ed27 47%,#81be25) border-box !important;
+  color: #e5ff9d !important;
+  box-shadow: inset 0 0 9px #b2fa374a !important;
+}
+body #nav button:focus-visible,body #screen button:focus-visible {
+  outline: 2px solid #f4ffae;
+  outline-offset: -4px;
+}
+body #screen .k108-home :is(.k108-panel,.k108-progress,.k1081-panel) {
+  background: var(--menu-edge) !important;
+}
+body #screen .k108-home :is(.k108-panel,.k108-progress,.k1081-panel)::after,
+body #screen .k108-home :is(.k1081-panelhead,.k108-focus) {
+  background: var(--menu-face);
+}
