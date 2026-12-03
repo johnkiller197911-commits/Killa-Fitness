@@ -1,9 +1,9 @@
 {
-  "version": "10.8.0",
-  "build": 1080,
+  "version": "10.8.1",
+  "build": 1081,
   "notes": [
-    "Reference-inspired cinematic landing page with metallic-green header, large Welcome Back hero, live weekly stats and training focus",
-    "Working Start/Resume Training, weekly completion list and actual logged-set progress graph",
-    "Preserves five-button navigation, personal history, workout generator and offline update mechanisms"
+    "Cinematic Home now retains all original dashboard information: Muscle Activity, Set Volume, Coach Feedback and Last Completed Session",
+    "Approved aggressive italic title style, angular green metallic panels and redesigned full-width chrome barbell header",
+    "Live data, navigation, training generator and local workout history preserved"
   ]
 }
