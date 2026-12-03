@@ -1,7 +1,7 @@
 {
-  "version": "10.8.5",
-  "build": 1085,
+  "version": "10.8.6",
+  "build": 1086,
   "notes": [
-    "Metallic-green menu boxes with polished bevels and a brighter lime selection across the dashboard, training menus, filters, settings and workout dialogs."
+    "The Home athlete now features behind submenu headings and workout dialogs."
   ]
 }
