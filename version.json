@@ -1,8 +1,7 @@
 {
-  "version": "10.8.7",
-  "build": 1087,
+  "version": "10.8.8",
+  "build": 1088,
   "notes": [
-    "Replay completed workouts with their saved sets, loads, reps and personal bests.",
-    "Explore weekly sessions and working sets by muscle, with individual athlete renders."
+    "Buttons press into their metallic frames, with a deeper press on Start and Resume Training."
   ]
 }
