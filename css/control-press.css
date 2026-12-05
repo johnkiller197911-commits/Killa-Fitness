@@ -1,0 +1,24 @@
+/* Reverse the metal bevel under pressure. Native activation handles release and cancellation. */
+:root {
+  --press-shadow: inset 0 3px 5px #000c, inset 0 1px 1px #090d08, inset 0 -1px 1px #d8ff973d;
+  --press-depth: 1px;
+  --press-scale: .98;
+}
+.k108-launch {
+  --press-depth: 2px;
+  --press-scale: .965;
+}
+body :is(#screen,#nav,#modal,#timer,.brand-header,dialog)
+  :is(button:enabled,.insight-row,.insight-muscle,.insight-log summary,.k1081-activity-row):active:not(:where(.anatomy-map-hotspots *, .k108-panel-head button,.k108-progress-head button)),
+body #screen :is(.k108-panel-head,.k108-progress-head):has(button:enabled:active) {
+  box-shadow: var(--press-shadow) !important;
+  filter: brightness(.85);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-motion=reduced]) body :is(#screen,#nav,#modal,#timer,.brand-header,dialog)
+    :is(button:enabled,.insight-row,.insight-muscle,.insight-log summary,.k1081-activity-row):active:not(:where(.anatomy-map-hotspots *, .k108-panel-head button,.k108-progress-head button)),
+  html:not([data-motion=reduced]) body #screen :is(.k108-panel-head,.k108-progress-head):has(button:enabled:active) {
+    translate: 0 var(--press-depth);
+    scale: var(--press-scale);
+  }
+}
