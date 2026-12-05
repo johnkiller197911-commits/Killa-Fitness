@@ -16,18 +16,18 @@ function additions(){
  const activity={Chest:0,Back:0,Shoulders:0,Arms:0};
  w.forEach(h=>(h.exercises||[]).forEach(e=>{const group=muscle(e.name);if(Object.prototype.hasOwnProperty.call(activity,group))activity[group]+=(e.sets||[]).filter(valid).length}));
  const mx=Math.max(1,...Object.values(activity));
- const bars=['Chest','Back','Arms','Shoulders'].map(g=>'<div class="k1081-activity-row"><strong>'+g.toUpperCase()+'</strong><div class="k1081-track"><i style="width:'+Math.round(activity[g]/mx*100)+'%"></i></div><small>'+activity[g]+' SETS</small></div>').join('');
+ const bars=['Chest','Back','Arms','Shoulders'].map(g=>'<a class="k1081-activity-row" href="#set-volume?group='+g+'"><strong>'+g.toUpperCase()+'</strong><div class="k1081-track"><i style="width:'+Math.round(activity[g]/mx*100)+'%"></i></div><small>'+activity[g]+' SETS</small></a>').join('');
  const message=n>=goal?'WEEKLY TARGET ACHIEVED. Recover well and maintain good technique.':n>0?'KEEP BUILDING CONSISTENCY. '+n+' OF '+goal+' WORKOUTS COMPLETED THIS WEEK.':'YOUR NEXT WORKOUT IS READY. CHOOSE A MUSCLE GROUP AND START TRAINING.';
  const coach='<p class="k1081-coach-text">'+safe(message)+'</p><div class="k1081-pills"><span>'+n+' WORKOUTS</span><span>'+totalSets+' WORKING SETS</span><span>'+Math.max(0,goal-n)+' REMAINING</span></div><button class="k1081-link" type="button" onclick="go(\'generator\')">OPEN KILLA COACH ›</button>';
  const recent=state.history.at(-1);
- const last=recent?'<div class="k1081-last"><div><small>LAST COMPLETED WORKOUT</small><strong>'+safe(recent.name||'Workout')+'</strong><span>'+safe(new Date(recent.date).toLocaleDateString('en-AU'))+'</span></div><div><b>'+sets(recent)+'</b><small>WORKING SETS</small></div></div><button class="k1081-link" type="button" onclick="go(\'progress\')">VIEW SESSION HISTORY ›</button>'
+ const last=recent?'<div class="k1081-last"><div><small>LAST COMPLETED WORKOUT</small><strong><a href="'+safe(replayURL(recent,'home'))+'">'+safe(recent.name||'Workout')+'</a></strong><span>'+safe(new Date(recent.date).toLocaleDateString('en-AU'))+'</span></div><div><b>'+sets(recent)+'</b><small>WORKING SETS</small></div></div><button class="k1081-link" type="button" onclick="go(\'calendar\')">VIEW SESSION HISTORY ›</button>'
  :'<p>NO COMPLETED WORKOUTS RECORDED YET.</p><button class="k1081-link" type="button" onclick="go(\'train\')">OPEN TRAINING ›</button>';
  return '<div class="k1081-intro"><small>THE COMPLETE KILLA DASHBOARD</small><h2>PERFORMANCE COMMAND CENTRE</h2></div>'
  +'<div class="k1081-extras">'
- +panel('MUSCLE ACTIVITY','♡',bars+'<p class="k1081-note">Sets completed by muscle group this week</p>',"go('progress')")
- +panel('SET VOLUME','▥','<div class="k1081-total"><strong>'+totalSets.toLocaleString('en-AU')+'</strong><span>WORKING SETS THIS WEEK</span></div><p class="k1081-note">Completed sets across this week’s sessions.</p>',"go('progress')")
+ +panel('MUSCLE ACTIVITY','♡',bars+'<p class="k1081-note">Sets completed by muscle group this week</p>',"go('set-volume')")
+ +panel('SET VOLUME','▥','<div class="k1081-total"><strong>'+totalSets.toLocaleString('en-AU')+'</strong><span>WORKING SETS THIS WEEK</span></div><p class="k1081-note">Completed sets across this week’s sessions.</p>',"go('set-volume')")
  +panel('COACH FEEDBACK','✧',coach,null)
- +panel('LAST COMPLETED SESSION','▦',last,"go('progress')")
+ +panel('LAST COMPLETED SESSION','▦',last,recent?"location.hash=replayURL(state.history.at(-1),'home')":"go('calendar')")
  +'</div>';
 }
 home=function(){

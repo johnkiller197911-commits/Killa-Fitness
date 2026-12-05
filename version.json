@@ -1,7 +1,8 @@
 {
-  "version": "10.8.6",
-  "build": 1086,
+  "version": "10.8.7",
+  "build": 1087,
   "notes": [
-    "The Home athlete now features behind submenu headings and workout dialogs."
+    "Replay completed workouts with their saved sets, loads, reps and personal bests.",
+    "Explore weekly sessions and working sets by muscle, with individual athlete renders."
   ]
 }

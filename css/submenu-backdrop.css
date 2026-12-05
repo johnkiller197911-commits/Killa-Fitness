@@ -1,9 +1,9 @@
 /* Reframe the Home athlete on the right of each submenu's existing heading. */
-:root {
+body {
   --submenu-scene:
     linear-gradient(90deg,#070c08 0%,rgba(7,12,8,.97) 12%,rgba(7,12,8,.7) 38%,rgba(7,12,8,.12) 72%),
     linear-gradient(0deg,#070c08 0%,transparent 22%),
-    url('../assets/submenu-athlete.webp');
+    var(--route-art,url('../assets/submenu-athlete.webp'));
 }
 #screen:not(:has(.k108-home)) :is(.tx-page,.command-centre,.v5-command),
 #screen :is(.v6-progress-heading,.workout-top,.v5-victory,.v104-hero),
@@ -38,6 +38,6 @@
 #modal[open] {
   --scene-height:100px;
   --submenu-scene:linear-gradient(90deg,#0b100c 8%,rgba(11,16,12,.9) 43%,rgba(11,16,12,.55)),
-    linear-gradient(0deg,#0b100c,transparent 65%),url('../assets/submenu-athlete.webp');
+    linear-gradient(0deg,#0b100c,transparent 65%),var(--route-art,url('../assets/submenu-athlete.webp'));
   background-color:#0b100c;
 }
