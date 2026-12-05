@@ -46,7 +46,7 @@ home=function(){
   +'<div><span class="k108-icon">◆</span><strong>'+completed+'</strong><small>WORKING SETS</small></div>'
   +'</div></section>'
   +'<div class="k108-duo">'
-  +'<section class="k108-panel"><header class="k108-panel-head"><span>▦</span><h2>WEEKLY WORKOUTS</h2><button onclick="go(\'progress\')" aria-label="Open weekly progress">›</button></header>'
+  +'<section class="k108-panel"><header class="k108-panel-head"><span>▦</span><h2>WEEKLY WORKOUTS</h2><button onclick="go(\'training-week\')" aria-label="Open training week">›</button></header>'
   +'<div class="k108-week"><div class="k108-ring" style="--p:'+progress+'%"><strong>'+count+'/'+goal+'</strong><small>SESSIONS</small></div>'
   +'<div class="k108-list">'+grpCompleted.map(g=>'<div><span class="'+(g.done?'done':'')+'">'+(g.done?'✓':'○')+'</span>'+g.group+'</div>').join('')+'</div></div></section>'
   +'<section class="k108-panel"><header class="k108-panel-head"><span>⊙</span><h2>TODAY’S FOCUS</h2><button onclick="go(\'generator\')" aria-label="Choose workout focus">›</button></header>'
